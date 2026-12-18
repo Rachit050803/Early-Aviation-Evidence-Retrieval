@@ -62,7 +62,7 @@ A cross-encoder reranker over BM25 is the best system. Giving the reranker the q
 | `pool/` | Judging pool and the blind packet used for the LLM agreement check |
 | `qrels/` | Judgments (append-only; the latest record per pair wins), LLM check labels, TREC qrels |
 | `results/` | Metrics, per-query scores, significance test, agreement, failure analysis |
-| `presentation/` | Slides |
+
 
 ## Setup
 
