@@ -1,0 +1,25 @@
+{
+  "script": "src.resolve_seeds",
+  "generated_at": "2026-11-29T21:17:11+00:00",
+  "api_url": "https://en.wikipedia.org/w/api.php",
+  "user_agent": "CS6200-AviationEvidenceIR/0.1 (student information-retrieval course project; low volume, <=1 req/s) python-requests",
+  "fetched_at": [
+    "2026-11-29T21:17:06+00:00"
+  ],
+  "api_params": {
+    "action": "query",
+    "redirects": 1,
+    "prop": "info|pageprops",
+    "ppprop": "disambiguation"
+  },
+  "n_seeds": 40,
+  "status_counts": {
+    "ok": 32,
+    "redirect": 8
+  },
+  "python": "3.13.7",
+  "packages": {
+    "requests": "2.34.2",
+    "pyyaml": "6.0.4"
+  }
+}

@@ -1,0 +1,61 @@
+# Phase 1c round 2: titles hand-picked from the round-2 link and search pool for closer review.
+# SUGGESTIONS ONLY. Rachit writes the final list to data/articles_final.txt.
+# Aircraft tied to the seed claims
+Mozhaysky's airplane
+Vuia 1
+Ellehammer semi-biplane
+Kress Drachenflieger
+Derwitzer Glider
+Blériot III
+Blériot VII
+Blériot XI
+Antoinette IV
+Antoinette VII
+AEA Red Wing
+AEA Silver Dart
+Curtiss No. 1
+Santos-Dumont's experiments in Monaco
+# Engines
+Antoinette 8V
+Anzani 3-cylinder fan engines
+Box kite
+# People
+Horatio Frederick Phillips
+Victor Tatin
+Ella Pilcher
+Léon Levavasseur
+Hubert Latham
+Charles Voisin
+Frederick Walker Baldwin
+Thomas Scott Baldwin
+Louis Paulhan
+Charles de Lambert (aviator)
+Hart O. Berg
+Griffith Brewer
+Albert Francis Zahm
+Paul E. Garber
+Frank P. Lahm
+Benjamin Foulois
+# Places, organisations, prizes, companies
+Waitohi
+Château de Bagatelle
+Fort Myer
+Morris Park Aerodrome
+Port-Aviation
+Issy-les-Moulineaux
+Aeronautical Division, U.S. Signal Corps
+Daily Mail aviation prizes
+Gordon Bennett Trophy (aeroplanes)
+Langley Gold Medal
+Wright Company
+Herring-Curtiss Company
+Curtiss Aeroplane and Motor Company
+Scientific American
+History of hang gliding
+# Broad, checked for coverage
+Smithsonian Institution
+Alexander Graham Bell
+Le Mans
+The Wright Brothers (book)
+Hawthorn Hill
+Gallant Journey

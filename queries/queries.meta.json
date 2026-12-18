@@ -1,0 +1,151 @@
+{
+  "script": "src.build_queries",
+  "generated_at": "2026-12-17T23:31:46+00:00",
+  "spec": "queries/queries_spec.yaml",
+  "provenance": "2026-12-10: 20 claims picked and narratives written. Q01-Q10 adapt the progress-report claims and narratives; Q11-Q20 are new.",
+  "per_query": {
+    "Q01": {
+      "origin": "report",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "The claimed aviation event for which Whitehead is now best known reportedly took place in Fairfield, Connecticut, on 14 August 1901 and was described at length in an article in the edition of 18 August 1901 of the weekly Bridgeport Herald newspaper."
+    },
+    "Q02": {
+      "origin": "report",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "Following repairs, the Wrights finally took to the air on December 17, 1903, making two flights each from level ground into a freezing headwind gusting to 27 miles per hour (43 km/h)."
+    },
+    "Q03": {
+      "origin": "report",
+      "control": false,
+      "bracketed_edit": true,
+      "verbatim": "These were the first heavier-than-air flights certified by the Aeroclub of France, the first such flights officially witnessed by an aeronautics recordkeeping body, and the first of their kind recognised by the Fédération Aéronautique Internationale."
+    },
+    "Q04": {
+      "origin": "report",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "Witnesses interviewed many years afterwards describe observing Pearse flying and landing a powered heavier-than-air machine on 31 March 1903, nine months before the Wright brothers flew."
+    },
+    "Q05": {
+      "origin": "report",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "Some consider the Éole to have been the first true aeroplane, given that it left the ground under its own power and carried a person through the air for a short distance, and that the event of 8 October 1890 was the first successful flight."
+    },
+    "Q06": {
+      "origin": "report",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "Langley gave up the project after two crashes on take-off on October 7 and December 8, 1903."
+    },
+    "Q07": {
+      "origin": "report",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "In 1925, Orville attempted to pressure the Smithsonian by warning that he would send the Flyer to the Science Museum in London if the Institution refused to recognize his and Wilbur's accomplishment."
+    },
+    "Q08": {
+      "origin": "report",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "The Wright brothers' claim is sometimes challenged because their flight on December 17, 1903, was not officially witnessed, and because their airplane, the Wright Flyer, used a rail for takeoff."
+    },
+    "Q09": {
+      "origin": "report",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "Some aviation historians believe that applying the system of three-axis flight control on the 1902 glider was equal to, or even more significant, than the addition of power to the 1903 Flyer."
+    },
+    "Q10": {
+      "origin": "report",
+      "control": true,
+      "bracketed_edit": false,
+      "verbatim": "Since they could not find a suitable automobile engine for the task, they commissioned their employee Charlie Taylor to build a new design from scratch, a lightweight 12-horsepower (9-kilowatt) gasoline engine, weighing 180 pounds (82 kg), with a 1-US-gallon (3.8 L; 0.83 imp gal) fuel tank."
+    },
+    "Q11": {
+      "origin": "new",
+      "control": false,
+      "bracketed_edit": true,
+      "verbatim": "He is credited with a powered hop of 11 m (36 ft) made on 18 March 1906, and he later claimed a powered hop of 24 m (79 ft)."
+    },
+    "Q12": {
+      "origin": "new",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "At the Smithsonian's instigation, Glenn Curtiss extensively modified the Aerodrome in an attempt to bypass the Wright brothers' patent on aircraft and to vindicate Langley."
+    },
+    "Q13": {
+      "origin": "new",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "On March 8, 2013, the aviation annual Jane's All the World's Aircraft published an editorial by Paul Jackson endorsing the Whitehead claim."
+    },
+    "Q14": {
+      "origin": "new",
+      "control": false,
+      "bracketed_edit": true,
+      "verbatim": "He developed some of the first flying machines and is credited with the first successful flight of a powered aircraft of any sort, a powered model plane, in 1857 and is sometimes credited with the first manned powered flight in history aboard his Monoplane in 1874."
+    },
+    "Q15": {
+      "origin": "new",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "Working in conjunction with his brother Gustav, Lilienthal made over 2,000 flights in gliders of his design starting in 1891 with his first glider version, the Derwitzer Glider, until his death in a gliding crash in 1896."
+    },
+    "Q16": {
+      "origin": "new",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "Although Montgomery never claimed firsts, his gliding experiments of the 1880s are considered by some historians and organizations to have been the first controlled flights of a heavier-than-air flying machine in America or in the Western Hemisphere, depending on the source."
+    },
+    "Q17": {
+      "origin": "new",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "In 1906, the 14-bis made \"the first officially witnessed unaided takeoff and flight by a heavier-than-air aircraft\" in Europe, at the Château de Bagatelle, Paris, France."
+    },
+    "Q18": {
+      "origin": "new",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "In 1908, after the Wrights' first flights in France, Archdeacon publicly admitted he had done them an injustice."
+    },
+    "Q19": {
+      "origin": "new",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "The broad protection intended by this patent succeeded when the Wrights won patent infringement lawsuits against Glenn Curtiss and other early aviators who used ailerons to emulate lateral control described in the patent and demonstrated by the Wrights in their 1908 public flights."
+    },
+    "Q20": {
+      "origin": "new",
+      "control": false,
+      "bracketed_edit": false,
+      "verbatim": "The Flyer III became practical and dependable, flying reliably for significant durations, and bringing its pilot back to the starting point safely, and landing without damage."
+    }
+  },
+  "n_queries": 20,
+  "source_articles": [
+    "Ader Éole",
+    "Alberto Santos-Dumont",
+    "Claims to the first airplane flight",
+    "Félix du Temple de la Croix",
+    "Gustave Whitehead",
+    "John Joseph Montgomery",
+    "Langley Aerodrome",
+    "Otto Lilienthal",
+    "Richard Pearse",
+    "Samuel Langley",
+    "Santos-Dumont 14-bis",
+    "Traian Vuia",
+    "Wright Flyer",
+    "Wright Flyer III",
+    "Wright brothers",
+    "Wright brothers patent war"
+  ],
+  "python": "3.13.7",
+  "packages": {
+    "pyyaml": "6.0.4"
+  }
+}

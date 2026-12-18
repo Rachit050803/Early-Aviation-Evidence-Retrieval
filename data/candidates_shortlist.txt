@@ -1,0 +1,66 @@
+# Phase 1c: titles hand-picked from the seed-link and search pool for closer review.
+# SUGGESTIONS ONLY. Rachit writes the final list to data/articles_final.txt.
+# Historiography and the first-flight disputes
+Early flying machines
+Aviation in the pioneer era
+History by Contract
+Charles Harvard Gibbs-Smith
+Tom D. Crouch
+Jane's All the World's Aircraft
+Stanley Yale Beach
+Charles Doolittle Walcott
+National Air and Space Museum
+Science Museum, London
+John T. Daniels
+Flying Machines Which Do Not Fly
+Wright Brothers National Memorial
+Kitty Hawk, North Carolina
+Steam-powered aircraft
+# Aircraft
+Whitehead No. 21
+Wright Flyer II
+Wright Model A
+Santos-Dumont Demoiselle
+Santos-Dumont number 6
+Voisin 1907 biplane
+Farman III
+AEA June Bug
+AEA White Wing
+Ader Avion II
+Du Temple Monoplane
+Blériot VIII
+# Engines and control
+Stephen M. Balzer
+Antoinette (manufacturer)
+Aircraft engine
+Aileron
+Wing warping
+Adverse yaw
+# Pioneers
+Ernest Archdeacon
+Henri Deutsch de la Meurthe
+Ferdinand Ferber
+Léon Delagrange
+Alphonse Pénaud
+Louis Pierre Mouillard
+Jean-Marie Le Bris
+George Cayley
+Lawrence Hargrave
+Francis Herbert Wenham
+Wilhelm Kress
+Thomas Selfridge
+Samuel Franklin Cody
+Daniel J. Maloney
+Robert Esnault-Pelterie
+John Alexander Douglas McCurdy
+Katharine Wright Haskell
+Milton Wright (bishop)
+# Organisations and events
+Aéro-Club de France
+Aero Club of America
+Fédération Aéronautique Internationale
+Grande Semaine d'Aviation de la Champagne
+Dayton Aviation Heritage National Historical Park
+# Broad, but used as examples in the progress report
+Airship
+Steam engine

@@ -1,0 +1,253 @@
+# Phase 2 query specification -> queries/queries.jsonl (built by `python -m src.build_queries`).
+#
+# PROVENANCE: Q01-Q10 adapt the claims and narratives from the progress report (explicit 3/2/1 lines
+# added). Q11-Q20 are new.
+# Rachit should review and edit them; this file is the place to do that, then re-run the builder.
+#
+# Fields:
+#   source_pid: the passage the claim sentence comes from (its article is the excluded source article)
+#   verbatim:   the exact sentence as it appears in that passage (checked by the builder)
+#   claim:      the query text; equals `verbatim` unless a bracketed referent replaces a pronoun
+#   origin:     report (adapted from the progress report) or new
+#   control:    true for the uncontested control query
+
+- qid: Q01
+  origin: report
+  source_pid: gustave_whitehead_0011
+  verbatim: "The claimed aviation event for which Whitehead is now best known reportedly took place in Fairfield, Connecticut, on 14 August 1901 and was described at length in an article in the edition of 18 August 1901 of the weekly Bridgeport Herald newspaper."
+  narrative: >-
+    The user wants to check whether this flight happened. Evidence includes the contemporary newspaper account,
+    later witness statements and affidavits, and the reasons historians doubt it (for example, that no photograph
+    shows the aircraft in flight). Grade 3: describes the 14 August 1901 flight or the Bridgeport Herald report,
+    eyewitness statements about it, or the case against it. Grade 2: bears on the claim without addressing the 1901
+    evidence itself, such as later endorsements of Whitehead and how they were qualified, or the dispute over the
+    Smithsonian's position. Grade 1: Whitehead's life or other aircraft, with nothing about the 1901 event.
+
+- qid: Q02
+  origin: report
+  source_pid: wright_brothers_0050
+  verbatim: "Following repairs, the Wrights finally took to the air on December 17, 1903, making two flights each from level ground into a freezing headwind gusting to 27 miles per hour (43 km/h)."
+  narrative: >-
+    Evidence is any independent account of the four flights of December 17, 1903: distances, times, who flew,
+    the wind, witnesses, or the photograph. Grade 3: gives the number of flights, who flew them, their distances or
+    times, or the conditions that day. Grade 2: corroborates that the flights took place without the specifics, such
+    as the first-flight photograph or the site. Grade 1: the same aviators or place but a different event, such as
+    the gliding seasons, the 1904 flights, or Langley's failed attempt nine days earlier; passages about later
+    flights count only if they restate the 1903 figures.
+
+- qid: Q03
+  origin: report
+  source_pid: alberto_santos_dumont_0001
+  verbatim: "These were the first heavier-than-air flights certified by the Aeroclub of France, the first such flights officially witnessed by an aeronautics recordkeeping body, and the first of their kind recognised by the Fédération Aéronautique Internationale."
+  claim: "[Santos-Dumont's 1906 flights in the 14-bis at Bagatelle] were the first heavier-than-air flights certified by the Aeroclub of France, the first such flights officially witnessed by an aeronautics recordkeeping body, and the first of their kind recognised by the Fédération Aéronautique Internationale."
+  narrative: >-
+    The claim is about official certification, not about who flew first. Evidence describes the October and
+    November 1906 flights at Bagatelle, how they were observed, and the prizes awarded. Grade 3: describes those
+    flights and their official observation or certification. Grade 2: complicates the "first", for example earlier
+    unofficial flights by others, earlier powered hops in Europe, or the European skepticism toward unwitnessed
+    claims that explains why the 1906 flights were treated as first in Europe. Grade 1: Santos-Dumont's airships or
+    later aircraft, or later events such as the Wrights' 1908 demonstrations, with no bearing on certification.
+
+- qid: Q04
+  origin: report
+  source_pid: richard_pearse_0000
+  verbatim: "Witnesses interviewed many years afterwards describe observing Pearse flying and landing a powered heavier-than-air machine on 31 March 1903, nine months before the Wright brothers flew."
+  narrative: >-
+    Evidence includes witness recollections, disputes over the date (1902, 1903 or 1904), and Pearse's own
+    statements about what he achieved. Descriptions of his aircraft are useful only if they bear on whether it could
+    fly. Grade 3: describes the 31 March 1903 event, the evidence for its date, or Pearse's own account of what he
+    achieved. Grade 2: bears on how far the claim can be credited, such as how well his aircraft was controlled or
+    how historians rate his claim. Grade 1: mentions Pearse in passing, for example in a list of claimants or as an
+    early user of roll control, without the flight itself.
+
+- qid: Q05
+  origin: report
+  source_pid: ader_eole_0003
+  verbatim: "Some consider the Éole to have been the first true aeroplane, given that it left the ground under its own power and carried a person through the air for a short distance, and that the event of 8 October 1890 was the first successful flight."
+  narrative: >-
+    Evidence says whether the Éole left the ground in October 1890, how far and how high, who reported it and when,
+    and whether that counts as flight, since it had no effective control. Grade 3: describes the 1890 event
+    (distance, height, control, or the source of the account) or explicitly classes it as a hop rather than a
+    flight. Grade 2: mentions the 1890 event without detail, gives a different date for it (such as 9 October 1890)
+    without other detail, or sets out what counts as a "first flight" in a way that explicitly includes or excludes
+    Ader. Grade 1: Ader's later aircraft, the army trials, or his other inventions, unless they bear on the 1890
+    event.
+
+- qid: Q06
+  origin: report
+  source_pid: samuel_langley_0015
+  verbatim: "Langley gave up the project after two crashes on take-off on October 7 and December 8, 1903."
+  narrative: >-
+    Evidence describes the two manned launches from the houseboat on the Potomac in October and December 1903, what
+    happened to the pilot, and why they failed (the launch mechanism or the aircraft itself). Grade 3: describes
+    either or both 1903 attempts and their outcome, or Langley's abandoning the project. Grade 2: later tests of the
+    same aircraft, such as the modified Aerodrome flown in 1914, since they bear on whether it could have flown, or
+    the engine's part in the attempts. Grade 1: the same program but a different event, such as the unmanned model
+    flights of 1896, or the Smithsonian dispute without the crashes.
+
+- qid: Q07
+  origin: report
+  source_pid: wright_flyer_0030
+  verbatim: "In 1925, Orville attempted to pressure the Smithsonian by warning that he would send the Flyer to the Science Museum in London if the Institution refused to recognize his and Wilbur's accomplishment."
+  narrative: >-
+    Evidence covers the Smithsonian's credit to Langley's Aerodrome, the 1914 Curtiss tests it relied on, Orville's
+    sending the Flyer to London, the Smithsonian's 1942 retraction, and the Flyer's return in 1948. The
+    cause-and-effect link between the Smithsonian's position and the Flyer going to London is what needs support.
+    Grade 3: supports the cause, the effect, or the link between them. Grade 2: a related part of the dispute, such
+    as the 1914 tests, the 1942 retraction, or the 1948 agreement on how the Smithsonian credits the Wrights.
+    Grade 1: the Flyer's construction or 1903 flights, or a museum's general history, without the dispute.
+
+- qid: Q08
+  origin: report
+  source_pid: claims_to_the_first_airplane_flight_0002
+  verbatim: "The Wright brothers' claim is sometimes challenged because their flight on December 17, 1903, was not officially witnessed, and because their airplane, the Wright Flyer, used a rail for takeoff."
+  narrative: >-
+    Evidence describes how the Flyer was launched on December 17, 1903, the wind that day, who witnessed it, and the
+    counterarguments, such as aircraft that took off unassisted or the Wrights' later public flights. Grade 3: the
+    factual basis of the criticism (the rail, the headwind, the lack of official witnesses) or the argument from the
+    other side, such as an aircraft taking off on its own wheels without assistance. Grade 2: shows that assisted
+    launches continued (the catapult used from 1904), or that the Wrights' aircraft were practical regardless of
+    launch method. Grade 1: the Flyer's construction or later aircraft with nothing about launch or witnesses.
+
+- qid: Q09
+  origin: report
+  source_pid: wright_brothers_0042
+  verbatim: "Some aviation historians believe that applying the system of three-axis flight control on the 1902 glider was equal to, or even more significant, than the addition of power to the 1903 Flyer."
+  narrative: >-
+    Evidence describes the 1902 glider's controls (wing warping linked to a movable rudder, and the elevator) and how
+    they were tested, or shows that earlier gliders lacked roll or yaw control, or weighs the significance of
+    three-axis control. Passages about engines or powered flight are not useful. Grade 3: the 1902 glider's
+    three-axis control and its testing, or a judgment of its significance. Grade 2: support by contrast, such as
+    earlier gliders controlled by shifting body weight, or the patent and later disputes showing the system was
+    treated as novel. Grade 1: the same people or gliders with nothing on control, such as records or crashes.
+
+- qid: Q10
+  origin: report
+  control: true
+  source_pid: wright_flyer_0006
+  verbatim: "Since they could not find a suitable automobile engine for the task, they commissioned their employee Charlie Taylor to build a new design from scratch, a lightweight 12-horsepower (9-kilowatt) gasoline engine, weighing 180 pounds (82 kg), with a 1-US-gallon (3.8 L; 0.83 imp gal) fuel tank."
+  narrative: >-
+    Control query (uncontested). Evidence gives the Flyer engine's builder, build time, power, or weight. Grade 3:
+    states who built the engine, how long it took, or its power or weight. Grade 2: partial support, such as Charlie
+    Taylor's role as the Wrights' mechanic without the engine's specifications, or engine details without the
+    builder. Grade 1: other early engines, unless directly compared with this one.
+
+- qid: Q11
+  origin: new
+  source_pid: traian_vuia_0000
+  verbatim: "He is credited with a powered hop of 11 m (36 ft) made on 18 March 1906, and he later claimed a powered hop of 24 m (79 ft)."
+  claim: "[Traian Vuia] is credited with a powered hop of 11 m (36 ft) made on 18 March 1906, and he later claimed a powered hop of 24 m (79 ft)."
+  narrative: >-
+    The user wants to check what Vuia actually achieved in 1906. Evidence gives the dates, places, distances and
+    conditions of his powered hops, including whether the aircraft took off from flat ground without a rail or
+    catapult, and who witnessed them. Grade 3: describes the 18 March 1906 hop or a later hop with its distance or
+    circumstances. Grade 2: bears on how the hops should be rated, such as whether they count as flights, credit
+    given to Vuia by later sources, or comparison with the 14-bis flights later in 1906. Grade 1: Vuia or his
+    aircraft without the 1906 hops, such as design details or his later career.
+
+- qid: Q12
+  origin: new
+  source_pid: langley_aerodrome_0005
+  verbatim: "At the Smithsonian's instigation, Glenn Curtiss extensively modified the Aerodrome in an attempt to bypass the Wright brothers' patent on aircraft and to vindicate Langley."
+  narrative: >-
+    Evidence covers the 1914 modification and tests of Langley's Aerodrome: who instigated them, what was changed,
+    how the machine performed on Keuka Lake, and the motive (the patent fight and Langley's reputation). Grade 3:
+    describes the 1914 modifications or tests and their purpose, or the Smithsonian's role in them. Grade 2: related
+    consequences or criticism, such as claims that the changes were alterations rather than restoration, the 1942
+    publication of the modifications and retraction, or the patent lawsuits as background. Grade 1: the Aerodrome or
+    Curtiss without the 1914 episode, such as the 1903 crashes or Curtiss's own aircraft.
+
+- qid: Q13
+  origin: new
+  source_pid: claims_to_the_first_airplane_flight_0031
+  verbatim: "On March 8, 2013, the aviation annual Jane's All the World's Aircraft published an editorial by Paul Jackson endorsing the Whitehead claim."
+  narrative: >-
+    Evidence concerns the 2013 Jane's editorial endorsing Whitehead: what it said, who wrote it, how the publisher
+    responded, and how historians and aviation bodies reacted. Grade 3: describes the editorial or the publisher's
+    response to it. Grade 2: the wider 2013 revival of the Whitehead claim, such as the Connecticut legislation or
+    statements by aviation bodies, or the 1901 evidence the editorial relied on, presented as part of that dispute.
+    Grade 1: Whitehead, his aircraft, or Jane's as a publication, without the 2013 controversy.
+
+- qid: Q14
+  origin: new
+  source_pid: felix_du_temple_de_la_croix_0000
+  verbatim: "He developed some of the first flying machines and is credited with the first successful flight of a powered aircraft of any sort, a powered model plane, in 1857 and is sometimes credited with the first manned powered flight in history aboard his Monoplane in 1874."
+  claim: "[Félix du Temple] developed some of the first flying machines and is credited with the first successful flight of a powered aircraft of any sort, a powered model plane, in 1857 and is sometimes credited with the first manned powered flight in history aboard his Monoplane in 1874."
+  narrative: >-
+    Evidence says what du Temple's machines actually did: the 1857 powered model flights and the 1874 monoplane trial
+    (whether it left the ground, how, with what assistance, and with a pilot aboard), and whether that counts as a
+    manned powered flight. Grade 3: describes the 1874 trial or the 1857 model flights, or explicitly judges whether
+    they count as flight. Grade 2: places his attempt among similar early powered hops, such as other ramp-assisted
+    launches, or gives criteria for counting a hop as a flight. Grade 1: his naval career, or steam engines and other
+    aircraft with no link to his trials.
+
+- qid: Q15
+  origin: new
+  source_pid: otto_lilienthal_0007
+  verbatim: "Working in conjunction with his brother Gustav, Lilienthal made over 2,000 flights in gliders of his design starting in 1891 with his first glider version, the Derwitzer Glider, until his death in a gliding crash in 1896."
+  narrative: >-
+    Evidence confirms or questions the scale and span of Lilienthal's gliding: the number of flights, the gliders he
+    used, when they began (1891, the Derwitzer glider) and when they ended (his fatal crash in 1896). Grade 3: gives
+    the number of flights, or the 1891 start or 1896 end of his gliding with his own gliders. Grade 2: describes his
+    gliding without those figures, such as the sites, typical distances, or how he controlled his gliders, or his
+    brother's part. Grade 1: his influence on later pioneers, his engineering business, or later hang gliding,
+    without his own flights.
+
+- qid: Q16
+  origin: new
+  source_pid: john_joseph_montgomery_0001
+  verbatim: "Although Montgomery never claimed firsts, his gliding experiments of the 1880s are considered by some historians and organizations to have been the first controlled flights of a heavier-than-air flying machine in America or in the Western Hemisphere, depending on the source."
+  narrative: >-
+    The claim is about whether Montgomery's gliding in the 1880s counts as the first controlled heavier-than-air
+    flight in America. Evidence describes those flights (where, when, how far, and how they were controlled), when
+    and how they were first reported, and who credits or disputes them. Grade 3: describes the 1880s glides or how
+    the "first" credit is supported or disputed. Grade 2: his control methods or later gliders that bear on his
+    capability, such as the 1905 flights with Daniel Maloney, or his place among other glider pioneers. Grade 1:
+    his life, death, honours, or portrayals such as the 1946 film, without the 1880s flights.
+
+- qid: Q17
+  origin: new
+  source_pid: santos_dumont_14_bis_0000
+  verbatim: "In 1906, the 14-bis made \"the first officially witnessed unaided takeoff and flight by a heavier-than-air aircraft\" in Europe, at the Château de Bagatelle, Paris, France."
+  narrative: >-
+    Evidence covers the 1906 Bagatelle flights of the 14-bis: whether it took off under its own power without a
+    launch rail or catapult, who officially witnessed it, the distances flown, and the prizes. Grade 3: describes
+    the 1906 takeoffs and their official observation. Grade 2: the contrast or competition, such as aircraft that
+    used rails, catapults or headwinds, earlier powered hops in Europe, or disputes about who was first in Europe.
+    Grade 1: the 14-bis's construction or Santos-Dumont's other craft, with nothing about the 1906 takeoffs.
+
+- qid: Q18
+  origin: new
+  source_pid: wright_brothers_0074
+  verbatim: "In 1908, after the Wrights' first flights in France, Archdeacon publicly admitted he had done them an injustice."
+  narrative: >-
+    The claim links the Wrights' 1908 flights in France to a change of mind by Ernest Archdeacon, a leading French
+    doubter. Evidence describes European skepticism of the Wrights before 1908, including Archdeacon's own
+    statements, the 1908 demonstrations, and how doubters responded. Grade 3: Archdeacon's doubts or his later
+    admission, or the 1908 demonstrations changing European opinion. Grade 2: general European skepticism or the
+    secrecy that caused it, or other doubters won over by the 1908 flights. Grade 1: Archdeacon's clubs, prizes or
+    gliders, or the Wrights' 1908 flights described without the reaction to them.
+
+- qid: Q19
+  origin: new
+  source_pid: wright_brothers_patent_war_0011
+  verbatim: "The broad protection intended by this patent succeeded when the Wrights won patent infringement lawsuits against Glenn Curtiss and other early aviators who used ailerons to emulate lateral control described in the patent and demonstrated by the Wrights in their 1908 public flights."
+  narrative: >-
+    Evidence concerns how the Wrights' 1906 patent was enforced against aviators who used ailerons: the lawsuits
+    against Curtiss and others, the court rulings that ailerons were covered, and how the dispute ended. Grade 3:
+    describes the lawsuits or the rulings that the patent covered ailerons. Grade 2: context that changes how the
+    claim reads, such as who first used ailerons, criticism of the Wrights' legal strategy, or the resolution
+    arranged by the government during the First World War. Grade 1: ailerons or wing warping as technology, or
+    Curtiss's aircraft, without the legal dispute.
+
+- qid: Q20
+  origin: new
+  source_pid: wright_flyer_iii_0004
+  verbatim: "The Flyer III became practical and dependable, flying reliably for significant durations, and bringing its pilot back to the starting point safely, and landing without damage."
+  narrative: >-
+    The claim is that by 1905 the Wrights' third powered aircraft was practical and dependable. Evidence gives its
+    1905 performance (durations, distances, turns, landings), the redesign after the July 1905 crash, and who
+    witnessed the flights. Grade 3: describes 1905 flights showing long, controlled, repeatable flight, such as the
+    39-minute circling flight. Grade 2: comparisons with the 1903 and 1904 machines or with European aircraft that
+    bear on "practical", or criticism such as reliance on catapult launches. Grade 1: the Flyer III's history apart
+    from its 1905 performance, such as later rebuilds, its museum display, or recovered pieces.

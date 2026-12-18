@@ -1,0 +1,196 @@
+# config.yaml: every project setting lives here (ground rule 8).
+# Values marked "FIXED DESIGN" are part of the project design.
+# Values marked "impl default" are implementation choices that can be tuned openly.
+
+seed: 42
+
+paths:
+  data_dir: data
+  raw_dir: data/raw
+  seed_titles: data/seed_titles.txt
+  seed_raw_dir: data/raw/seed_resolve     # cached API responses for Phase 1b
+  seeds_resolved: data/seeds_resolved.tsv
+  emb_dir: data/emb                     # git-ignored
+  articles_candidates: data/articles_candidates.md
+  articles_final: data/articles_final.txt   # written by Rachit
+  articles_tsv: data/articles.tsv
+  passages: data/passages.jsonl
+  collection_stats: data/collection_stats.json
+  queries: queries/queries.jsonl
+  runs_dir: runs
+  pool_dir: pool
+  qrels_dir: qrels
+  judgments: qrels/judgments.jsonl      # written via the judging tool
+  llm_judgments: qrels/llm_judgments.jsonl
+  qrels: qrels/qrels.txt
+  results_dir: results
+
+wikipedia:
+  api_url: https://en.wikipedia.org/w/api.php
+  # Descriptive User-Agent. Rachit decided (2026-11-29) that NO personal contact details are sent,
+  # so this deliberately omits the contact address that the Phase 1b brief / Wikimedia policy suggest.
+  # If Wikipedia ever blocks or throttles requests, revisit this with Rachit.
+  user_agent: "CS6200-AviationEvidenceIR/0.1 (student information-retrieval course project; low volume, <=1 req/s) python-requests"
+  min_request_interval_s: 1.0           # at least 1 s between requests (Phase 1b)
+  maxlag_s: 5                           # impl default: be polite under server lag
+  max_retries: 3                        # impl default
+  timeout_s: 30                         # impl default
+
+collection:
+  n_articles_min: 50                    # FIXED DESIGN
+  n_articles_max: 120                   # FIXED DESIGN (raised from 80 by Rachit, 2026-12-08)
+  n_passages_min: 2500                  # FIXED DESIGN (approximate); lowered from 3000 by Rachit, 2026-12-10
+  n_passages_max: 5000                  # FIXED DESIGN (approximate); stop and ask if outside
+  drop_sections:                        # Phase 1d
+    - References
+    - Notes
+    - Citations
+    - Sources
+    - Bibliography
+    - Further reading
+    - External links
+    - See also
+    - Gallery
+  # impl addition: obvious reference-section names not in the brief's list. A heading is also dropped when it
+  # is a combination of listed names (e.g. "Notes and references", "Sources and further reading").
+  drop_sections_extra:
+    - Footnotes
+    - Works cited
+  passage_unit: paragraph               # one passage per paragraph, keep section name
+  # Merge rule:
+  # merge any paragraph under merge_min_words words into the FOLLOWING paragraph of the same section
+  # (consecutive short paragraphs accumulate); a short remainder at the end of a section joins the previous
+  # passage of that section. A section with only short text becomes one passage if it has >= min_keep_words.
+  merge_min_words: 20
+  min_keep_words: 5
+  max_words: null                       # no splitting of long paragraphs (brief: one passage per paragraph)
+  raw_articles_dir: data/raw/articles
+
+candidates:                             # Phase 1c (all impl defaults; proposals only)
+  raw_dir: data/raw/candidates
+  stats_tsv: data/articles_candidates_stats.tsv
+  min_seed_links: 2                     # a linked title must be linked from >= this many seed articles
+  max_shortlist: 150                    # top-scored titles whose plain text is fetched for word counts
+  search_limit: 20                      # results per search query
+  search_queries:                       # search phrases only, not claims
+    - first powered flight claim
+    - early powered airplane 1900s
+    - glider pioneer 1890s
+    - early aircraft engine
+    - Wright Flyer Smithsonian controversy
+    - Aéro-Club de France 1906 prize
+    - Whitehead flight Bridgeport 1901
+    - Deutsch de la Meurthe prize
+    - Kitty Hawk 1903 flight
+    - history of aviation pioneers
+    - aircraft flight control wing warping aileron
+    - steam powered aircraft nineteenth century
+  round2:                               # Phase 1c round 2 (cap raised to 120); impl defaults
+    link_sources: data/candidates_round1_picks.txt
+    exclude: [data/candidates_shortlist.txt]   # plus all seeds
+    stats_tsv: data/articles_candidates_round2_stats.tsv
+    min_links: 2                        # linked from >= this many seed or round-1 articles
+    max_shortlist: 120
+    search_queries:
+      - Whitehead witnesses affidavit 1901
+      - Pearse Waitohi aircraft
+      - Langley Aerodrome Potomac houseboat 1903
+      - Santos-Dumont Bagatelle 1906
+      - Wright 1908 Le Mans demonstration
+      - Wright Military Flyer Fort Myer
+      - Lilienthal glider 1890s
+      - Chanute glider 1896 Dune
+      - Montgomery glider 1883
+      - Maxim flying machine 1894
+      - Mozhaysky aircraft 1884
+      - Vuia monoplane 1906
+      - Ellehammer 1906 flight
+      - Jatho 1903 flight
+      - Blériot XI Channel 1909
+      - Silver Dart 1909
+      - first flight Europe 1906 1907 1908
+      - Wright Curtiss patent lawsuit
+
+queries:
+  n_queries: 20                        # FIXED DESIGN
+  qid_format: "Q{:02d}"
+
+exclusion:
+  exclude_source_article: true          # FIXED DESIGN: applied before any cutoff, every system
+
+retrieval:
+  run_depth: 100                        # impl default: ranks written per query, after exclusion
+  bm25:
+    tag: bm25
+    library: bm25s
+    method: lucene                      # impl default (bm25s default)
+    k1: 1.5                             # impl default (bm25s default)
+    b: 0.75                             # impl default (bm25s default)
+    stemmer: english                    # PyStemmer
+    stopwords: en
+  ce:
+    tag: ce
+    model: cross-encoder/ms-marco-MiniLM-L-6-v2   # FIXED DESIGN
+    first_stage: bm25
+    rerank_depth: 50                    # FIXED DESIGN: BM25 top 50 (after exclusion)
+    query_field: claim                  # FIXED DESIGN
+    max_length: 512                     # impl default
+    batch_size: 32                      # impl default
+  ce_narr:
+    tag: ce_narr
+    model: cross-encoder/ms-marco-MiniLM-L-6-v2   # FIXED DESIGN: same cross-encoder
+    first_stage: bm25
+    rerank_depth: 50                    # FIXED DESIGN: same BM25 top 50
+    query_field: claim+narrative        # FIXED DESIGN
+    query_template: "{claim} {narrative}"   # Phase 7: plain join, the literal reading of "claim + narrative"
+    max_length: 512
+    batch_size: 32
+  dense_minilm:
+    tag: dense_minilm
+    model: sentence-transformers/all-MiniLM-L6-v2   # FIXED DESIGN
+    query_prefix: ""
+    normalize: true                     # cosine similarity
+    batch_size: 64
+  dense_bge:
+    tag: dense_bge
+    model: BAAI/bge-base-en-v1.5        # FIXED DESIGN
+    # Query instruction recommended by the model card for short-query -> passage retrieval (kept in Phase 6;
+    # passages get no prefix). Claims are single sentences, so this setting applies.
+    query_prefix: "Represent this sentence for searching relevant passages: "
+    normalize: true
+    batch_size: 32
+
+device: cpu                             # ground rule 9
+
+pooling:
+  depth: 10                             # FIXED DESIGN: top 10 from every run, deduplicated
+  runs: [bm25, ce, dense_minilm, dense_bge, ce_narr]
+
+judging:
+  # Wording from the progress report (Rachit's last submitted version), adopted 2026-12-12.
+  labels: {3: "Directly supports or contradicts the claim",
+           2: "Partial support, a caveat, or context that changes how the claim should be read",
+           1: "On topic (same aviator, aircraft, or event) but no help in checking the claim",
+           0: "Not relevant"}
+  # The tool must never show system, rank, score, or how many systems retrieved a passage.
+  shuffle_seed: 42
+
+llm_judge:
+  model: null                           # Phase 8: API model id for `--api`; set it before running
+  sample_fraction: 0.25                 # FIXED DESIGN: random 25% of the judged pool
+  sample_seed: 42
+  kappa_weights: linear                 # quadratic also reported
+
+evaluation:
+  ndcg_cutoff: 10                       # FIXED DESIGN, gain = label
+  precision_cutoff: 10                  # FIXED DESIGN
+  relevant_min_label: 2                 # FIXED DESIGN: P@10 counts label >= 2
+
+significance:
+  test: paired_randomization
+  metric: nDCG@10
+  system_a: ce_narr                     # FIXED DESIGN
+  system_b: ce
+  n_permutations: 10000                 # FIXED DESIGN
+  alternative: two-sided
+  seed: 42

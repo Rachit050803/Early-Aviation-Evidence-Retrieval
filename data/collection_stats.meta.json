@@ -1,0 +1,48 @@
+{
+  "script": "src.build_collection",
+  "generated_at": "2026-12-10T08:54:12+00:00",
+  "user_agent": "CS6200-AviationEvidenceIR/0.1 (student information-retrieval course project; low volume, <=1 req/s) python-requests",
+  "api_params": {
+    "action": "query",
+    "redirects": 1,
+    "prop": "extracts|revisions|info",
+    "explaintext": 1,
+    "exsectionformat": "wiki",
+    "rvprop": "ids|timestamp"
+  },
+  "fetched_at": [
+    "2026-12-10"
+  ],
+  "collection_config": {
+    "n_articles_min": 50,
+    "n_articles_max": 120,
+    "n_passages_min": 2500,
+    "n_passages_max": 5000,
+    "drop_sections": [
+      "References",
+      "Notes",
+      "Citations",
+      "Sources",
+      "Bibliography",
+      "Further reading",
+      "External links",
+      "See also",
+      "Gallery"
+    ],
+    "drop_sections_extra": [
+      "Footnotes",
+      "Works cited"
+    ],
+    "passage_unit": "paragraph",
+    "merge_min_words": 20,
+    "min_keep_words": 5,
+    "max_words": null,
+    "raw_articles_dir": "data/raw/articles"
+  },
+  "api_requests_this_run": 0,
+  "python": "3.13.7",
+  "packages": {
+    "requests": "2.34.2",
+    "pyyaml": "6.0.4"
+  }
+}

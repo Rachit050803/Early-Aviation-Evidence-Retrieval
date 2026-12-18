@@ -1,0 +1,11 @@
+{
+  "script": "src.candidate_report",
+  "generated_at": "2026-12-09T02:39:02+00:00",
+  "n_rows": 54,
+  "api_requests_this_run": 46,
+  "note": "est_paragraphs counts non-empty extract paragraphs outside drop_sections; merge rule unknown",
+  "python": "3.13.7",
+  "packages": {
+    "requests": "2.34.2"
+  }
+}

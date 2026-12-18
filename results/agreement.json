@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-12T23:23:45+00:00",
+  "n_pairs": 116,
+  "primary_weights": "linear",
+  "kappa": {
+    "linear": 0.8933823529411765,
+    "quadratic": 0.9452485840151038,
+    "unweighted": 0.826727743477395
+  },
+  "exact_agreement": 0.8706896551724138,
+  "within_one": 1.0,
+  "binary_relevant_agreement": 0.9396551724137931,
+  "confusion_rows_main_cols_llm": [
+    [
+      23,
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      30,
+      2,
+      0
+    ],
+    [
+      0,
+      5,
+      21,
+      3
+    ],
+    [
+      0,
+      0,
+      1,
+      27
+    ]
+  ],
+  "llm_models": [
+    "LLM (separate instance, fixed prompt in src/llm_judge.py; no API key available)"
+  ],
+  "mean_label_main": 1.5086206896551724,
+  "mean_label_llm": 1.5172413793103448,
+  "cross_checked_with": "sklearn.metrics.cohen_kappa_score"
+}

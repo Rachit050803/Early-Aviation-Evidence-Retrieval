@@ -1,0 +1,36 @@
+{
+  "script": "src.propose_candidates",
+  "generated_at": "2026-12-09T01:50:06+00:00",
+  "user_agent": "CS6200-AviationEvidenceIR/0.1 (student information-retrieval course project; low volume, <=1 req/s) python-requests",
+  "params": {
+    "raw_dir": "data/raw/candidates",
+    "stats_tsv": "data/articles_candidates_stats.tsv",
+    "min_seed_links": 2,
+    "max_shortlist": 150,
+    "search_limit": 20,
+    "search_queries": [
+      "first powered flight claim",
+      "early powered airplane 1900s",
+      "glider pioneer 1890s",
+      "early aircraft engine",
+      "Wright Flyer Smithsonian controversy",
+      "Aéro-Club de France 1906 prize",
+      "Whitehead flight Bridgeport 1901",
+      "Deutsch de la Meurthe prize",
+      "Kitty Hawk 1903 flight",
+      "history of aviation pioneers",
+      "aircraft flight control wing warping aileron",
+      "steam powered aircraft nineteenth century"
+    ]
+  },
+  "n_seed_pages": 38,
+  "n_pool_before_filter": 652,
+  "n_shortlisted": 150,
+  "api_requests_this_run": 237,
+  "score": "n_seed_links + 2 * n_search_hits",
+  "python": "3.13.7",
+  "packages": {
+    "requests": "2.34.2",
+    "pyyaml": "6.0.4"
+  }
+}

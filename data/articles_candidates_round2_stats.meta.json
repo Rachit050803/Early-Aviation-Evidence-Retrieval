@@ -1,0 +1,42 @@
+{
+  "script": "src.propose_round2",
+  "generated_at": "2026-12-09T02:34:06+00:00",
+  "params": {
+    "link_sources": "data/candidates_round1_picks.txt",
+    "exclude": [
+      "data/candidates_shortlist.txt"
+    ],
+    "stats_tsv": "data/articles_candidates_round2_stats.tsv",
+    "min_links": 2,
+    "max_shortlist": 120,
+    "search_queries": [
+      "Whitehead witnesses affidavit 1901",
+      "Pearse Waitohi aircraft",
+      "Langley Aerodrome Potomac houseboat 1903",
+      "Santos-Dumont Bagatelle 1906",
+      "Wright 1908 Le Mans demonstration",
+      "Wright Military Flyer Fort Myer",
+      "Lilienthal glider 1890s",
+      "Chanute glider 1896 Dune",
+      "Montgomery glider 1883",
+      "Maxim flying machine 1894",
+      "Mozhaysky aircraft 1884",
+      "Vuia monoplane 1906",
+      "Ellehammer 1906 flight",
+      "Jatho 1903 flight",
+      "Blériot XI Channel 1909",
+      "Silver Dart 1909",
+      "first flight Europe 1906 1907 1908",
+      "Wright Curtiss patent lawsuit"
+    ]
+  },
+  "n_sources": 83,
+  "n_pool": 1674,
+  "n_shortlisted": 120,
+  "api_requests_this_run": 138,
+  "score": "n_links + 2 * n_search_hits",
+  "python": "3.13.7",
+  "packages": {
+    "requests": "2.34.2"
+  }
+}

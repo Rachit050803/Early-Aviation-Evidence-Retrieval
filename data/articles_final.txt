@@ -1,0 +1,134 @@
+# FINAL article list (120). Approved from the suggested list (data/articles_suggested.txt) unchanged on 2026-12-08.
+# One canonical title per line; '#' lines are comments.
+
+# Seeds (canonical titles from data/seeds_resolved.tsv) (38)
+Wright brothers
+Wright Flyer
+Wright Flyer III
+Wright Glider
+Wright brothers patent war
+Charlie Taylor (mechanic)
+Huffman Prairie
+Kill Devil Hills, North Carolina
+Gustave Whitehead
+Alberto Santos-Dumont
+Santos-Dumont 14-bis
+Richard Pearse
+Clément Ader
+Ader Éole
+Ader Avion III
+Samuel Langley
+Langley Aerodrome
+Charles M. Manly
+Manly–Balzer engine
+Claims to the first airplane flight
+Otto Lilienthal
+Octave Chanute
+Augustus Moore Herring
+Hiram Maxim
+Karl Jatho
+Traian Vuia
+Jacob Ellehammer
+Glenn Curtiss
+Aerial Experiment Association
+Henri Farman
+Gabriel Voisin
+Louis Blériot
+Lyman Gilmore
+Preston Watson
+John Joseph Montgomery
+Percy Pilcher
+Félix du Temple de la Croix
+Alexander Mozhaysky
+
+# Round 1: Tier A (30)
+Early flying machines
+History by Contract
+Whitehead No. 21
+Stanley Yale Beach
+Charles Doolittle Walcott
+John T. Daniels
+Wright Brothers National Memorial
+Kitty Hawk, North Carolina
+Flying Machines Which Do Not Fly
+Steam-powered aircraft
+Wright Flyer II
+Wright Model A
+Voisin 1907 biplane
+Ader Avion II
+Du Temple Monoplane
+Aileron
+Wing warping
+AEA White Wing
+AEA June Bug
+Ernest Archdeacon
+Henri Deutsch de la Meurthe
+Ferdinand Ferber
+Stephen M. Balzer
+Thomas Selfridge
+Robert Esnault-Pelterie
+Blériot VIII
+Wilhelm Kress
+Francis Herbert Wenham
+Daniel J. Maloney
+Charles Harvard Gibbs-Smith
+
+# Round 1: Tier B (12)
+Aviation in the pioneer era
+Santos-Dumont number 6
+Santos-Dumont Demoiselle
+Antoinette (manufacturer)
+Léon Delagrange
+George Cayley
+Alphonse Pénaud
+Louis Pierre Mouillard
+Jean Marie Le Bris
+Lawrence Hargrave
+Grande Semaine d'Aviation de la Champagne
+Tom D. Crouch
+
+# Round 1: optional on-topic (3)
+Katharine Wright Haskell
+Milton Wright (bishop)
+Dayton Aviation Heritage National Historical Park
+
+# Round 2: Tier C (27)
+Waitohi
+Mozhaysky's airplane
+Vuia 1
+Ellehammer semi-biplane
+Kress Drachenflieger
+Derwitzer glider
+Albert Francis Zahm
+Griffith Brewer
+Hart O. Berg
+Paul E. Garber
+Aeronautical Division, U.S. Signal Corps
+AEA Red Wing
+AEA Silver Dart
+Curtiss No. 1
+Morris Park Aerodrome
+Louis Paulhan
+Wright Company
+Curtiss Aeroplane and Motor Company
+Antoinette 8V
+Léon Levavasseur
+Horatio Frederick Phillips
+Victor Tatin
+Charles de Lambert (aviator)
+Frank P. Lahm
+History of hang gliding
+Ella Pilcher
+Hubert Latham
+
+# Round 2: 10 of Tier D (10)
+Benjamin Foulois
+Blériot III
+Blériot VII
+Box kite
+Santos-Dumont's experiments in Monaco
+Gordon Bennett Trophy (aeroplanes)
+Frederick Walker Baldwin
+Thomas Scott Baldwin
+Gallant Journey
+Hawthorn Hill

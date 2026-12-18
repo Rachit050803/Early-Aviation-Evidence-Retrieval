@@ -1,0 +1,28 @@
+{
+  "tag": "bm25",
+  "run_file": "bm25.txt",
+  "model": "BM25 (bm25s)",
+  "params": {
+    "tag": "bm25",
+    "library": "bm25s",
+    "method": "lucene",
+    "k1": 1.5,
+    "b": 0.75,
+    "stemmer": "english",
+    "stopwords": "en",
+    "run_depth": 100,
+    "query_field": "claim",
+    "index_field": "text",
+    "exclusion": "source article removed before cutoff"
+  },
+  "date": "2026-12-10T23:34:00+00:00",
+  "python": "3.13.7",
+  "packages": {
+    "bm25s": "0.3.17",
+    "PyStemmer": "3.1.0",
+    "numpy": "2.5.5"
+  },
+  "n_queries": 20,
+  "n_passages": 2674,
+  "queries_sha256": "18fb7ee1cd687db94526667ddf3053dc7d7f117963a3a7527f18e94091d9b0da"
+}

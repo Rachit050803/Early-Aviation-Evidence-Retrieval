@@ -1,0 +1,507 @@
+{
+  "request": {
+    "action": "query",
+    "titles": "Wright brothers|Wilbur Wright|Orville Wright|Wright Flyer|Wright Flyer III|1902 Wright Glider|Wright brothers patent war|Charlie Taylor (mechanic)|Huffman Prairie|Kill Devil Hills|Gustave Whitehead|Alberto Santos-Dumont|Santos-Dumont 14-bis|Richard Pearse|Clément Ader|Ader Éole|Ader Avion III|Samuel Pierpont Langley|Langley Aerodrome|Charles M. Manly|Manly–Balzer engine|Claims to the first powered flight|Otto Lilienthal|Octave Chanute|Augustus Moore Herring|Hiram Maxim|Karl Jatho|Traian Vuia|Jacob Ellehammer|Glenn Curtiss|Aerial Experiment Association|Henri Farman|Gabriel Voisin|Louis Blériot|Lyman Gilmore|Preston Watson|John J. Montgomery|Percy Pilcher|Félix du Temple|Alexander Mozhaysky",
+    "redirects": 1,
+    "prop": "info|pageprops",
+    "ppprop": "disambiguation"
+  },
+  "fetched_at": "2026-11-29T21:17:06+00:00",
+  "response": {
+    "batchcomplete": true,
+    "query": {
+      "redirects": [
+        {
+          "from": "Orville Wright",
+          "to": "Wright brothers"
+        },
+        {
+          "from": "Wilbur Wright",
+          "to": "Wright brothers"
+        },
+        {
+          "from": "Kill Devil Hills",
+          "to": "Kill Devil Hills, North Carolina"
+        },
+        {
+          "from": "1902 Wright Glider",
+          "to": "Wright Glider"
+        },
+        {
+          "from": "Félix du Temple",
+          "to": "Félix du Temple de la Croix"
+        },
+        {
+          "from": "John J. Montgomery",
+          "to": "John Joseph Montgomery"
+        },
+        {
+          "from": "Samuel Pierpont Langley",
+          "to": "Samuel Langley"
+        },
+        {
+          "from": "Claims to the first powered flight",
+          "to": "Claims to the first airplane flight"
+        }
+      ],
+      "pages": [
+        {
+          "pageid": 58410,
+          "ns": 0,
+          "title": "Wright brothers",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-29T19:19:25Z",
+          "lastrevid": 1387604957,
+          "length": 156263
+        },
+        {
+          "pageid": 73093,
+          "ns": 0,
+          "title": "Henri Farman",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T16:41:28Z",
+          "lastrevid": 1382293169,
+          "length": 23793
+        },
+        {
+          "pageid": 93840,
+          "ns": 0,
+          "title": "Samuel Langley",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-28T22:42:50Z",
+          "lastrevid": 1381757430,
+          "length": 26777
+        },
+        {
+          "pageid": 127856,
+          "ns": 0,
+          "title": "Kill Devil Hills, North Carolina",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T05:31:12Z",
+          "lastrevid": 1383351021,
+          "length": 29514
+        },
+        {
+          "pageid": 152687,
+          "ns": 0,
+          "title": "Alberto Santos-Dumont",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T19:00:13Z",
+          "lastrevid": 1388114866,
+          "length": 177490
+        },
+        {
+          "pageid": 162795,
+          "ns": 0,
+          "title": "Louis Blériot",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T16:41:31Z",
+          "lastrevid": 1380035229,
+          "length": 41657
+        },
+        {
+          "pageid": 193875,
+          "ns": 0,
+          "title": "Clément Ader",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T16:41:32Z",
+          "lastrevid": 1387751977,
+          "length": 11362
+        },
+        {
+          "pageid": 201971,
+          "ns": 0,
+          "title": "Richard Pearse",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T16:41:32Z",
+          "lastrevid": 1387721709,
+          "length": 76301
+        },
+        {
+          "pageid": 290046,
+          "ns": 0,
+          "title": "Glenn Curtiss",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-25T16:55:55Z",
+          "lastrevid": 1382218216,
+          "length": 50202
+        },
+        {
+          "pageid": 300675,
+          "ns": 0,
+          "title": "Traian Vuia",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T19:00:16Z",
+          "lastrevid": 1358421344,
+          "length": 22671
+        },
+        {
+          "pageid": 302422,
+          "ns": 0,
+          "title": "Hiram Maxim",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T19:00:16Z",
+          "lastrevid": 1384348008,
+          "length": 32689
+        },
+        {
+          "pageid": 349452,
+          "ns": 0,
+          "title": "Karl Jatho",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-25T16:55:57Z",
+          "lastrevid": 1346701963,
+          "length": 6884
+        },
+        {
+          "pageid": 360887,
+          "ns": 0,
+          "title": "Otto Lilienthal",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-28T00:01:53Z",
+          "lastrevid": 1383864002,
+          "length": 36606
+        },
+        {
+          "pageid": 380375,
+          "ns": 0,
+          "title": "Lyman Gilmore",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-25T11:02:44Z",
+          "lastrevid": 1382084797,
+          "length": 4766
+        },
+        {
+          "pageid": 385084,
+          "ns": 0,
+          "title": "Percy Pilcher",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T16:41:38Z",
+          "lastrevid": 1382313713,
+          "length": 15663
+        },
+        {
+          "pageid": 389341,
+          "ns": 0,
+          "title": "Charlie Taylor (mechanic)",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-29T19:19:25Z",
+          "lastrevid": 1364268236,
+          "length": 10949
+        },
+        {
+          "pageid": 404300,
+          "ns": 0,
+          "title": "Octave Chanute",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T16:41:38Z",
+          "lastrevid": 1378878293,
+          "length": 21896
+        },
+        {
+          "pageid": 406154,
+          "ns": 0,
+          "title": "Gustave Whitehead",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-28T00:00:38Z",
+          "lastrevid": 1388346822,
+          "length": 85071
+        },
+        {
+          "pageid": 479124,
+          "ns": 0,
+          "title": "Aerial Experiment Association",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-25T16:56:02Z",
+          "lastrevid": 1375087055,
+          "length": 12989
+        },
+        {
+          "pageid": 493921,
+          "ns": 0,
+          "title": "John Joseph Montgomery",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T19:00:19Z",
+          "lastrevid": 1373710136,
+          "length": 56334
+        },
+        {
+          "pageid": 1018116,
+          "ns": 0,
+          "title": "Ader Éole",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-25T16:56:15Z",
+          "lastrevid": 1265373876,
+          "length": 7586
+        },
+        {
+          "pageid": 1018219,
+          "ns": 0,
+          "title": "Ader Avion III",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-28T00:00:54Z",
+          "lastrevid": 1344645245,
+          "length": 4237
+        },
+        {
+          "pageid": 1045608,
+          "ns": 0,
+          "title": "Wright Flyer",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-29T19:19:25Z",
+          "lastrevid": 1381255274,
+          "length": 54696
+        },
+        {
+          "pageid": 1262600,
+          "ns": 0,
+          "title": "Santos-Dumont 14-bis",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-28T22:42:54Z",
+          "lastrevid": 1387868947,
+          "length": 20000
+        },
+        {
+          "pageid": 1326133,
+          "ns": 0,
+          "title": "Alexander Mozhaysky",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T16:42:03Z",
+          "lastrevid": 1387509565,
+          "length": 10059
+        },
+        {
+          "pageid": 1368589,
+          "ns": 0,
+          "title": "Wright Flyer III",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-29T19:19:25Z",
+          "lastrevid": 1373543381,
+          "length": 17560
+        },
+        {
+          "pageid": 1675925,
+          "ns": 0,
+          "title": "Gabriel Voisin",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T16:42:11Z",
+          "lastrevid": 1373136568,
+          "length": 17500
+        },
+        {
+          "pageid": 2741904,
+          "ns": 0,
+          "title": "Huffman Prairie",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-29T19:19:25Z",
+          "lastrevid": 1387590301,
+          "length": 9837
+        },
+        {
+          "pageid": 3944707,
+          "ns": 0,
+          "title": "Manly–Balzer engine",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-28T22:42:58Z",
+          "lastrevid": 1321534527,
+          "length": 7892
+        },
+        {
+          "pageid": 4265675,
+          "ns": 0,
+          "title": "Langley Aerodrome",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-25T16:57:14Z",
+          "lastrevid": 1384155821,
+          "length": 11554
+        },
+        {
+          "pageid": 4426929,
+          "ns": 0,
+          "title": "Félix du Temple de la Croix",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-28T00:01:45Z",
+          "lastrevid": 1379761034,
+          "length": 12093
+        },
+        {
+          "pageid": 5033561,
+          "ns": 0,
+          "title": "Wright Glider",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-29T19:19:25Z",
+          "lastrevid": 1383994707,
+          "length": 20766
+        },
+        {
+          "pageid": 10095055,
+          "ns": 0,
+          "title": "Preston Watson",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-27T16:44:19Z",
+          "lastrevid": 1383094573,
+          "length": 42695
+        },
+        {
+          "pageid": 10095442,
+          "ns": 0,
+          "title": "Augustus Moore Herring",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-25T16:59:15Z",
+          "lastrevid": 1380653629,
+          "length": 7435
+        },
+        {
+          "pageid": 16097319,
+          "ns": 0,
+          "title": "Jacob Ellehammer",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-25T11:08:42Z",
+          "lastrevid": 1359929814,
+          "length": 8206
+        },
+        {
+          "pageid": 21859436,
+          "ns": 0,
+          "title": "Wright brothers patent war",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-29T19:19:25Z",
+          "lastrevid": 1385118554,
+          "length": 39308
+        },
+        {
+          "pageid": 23000675,
+          "ns": 0,
+          "title": "Charles M. Manly",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-29T03:11:51Z",
+          "lastrevid": 1372481439,
+          "length": 4501
+        },
+        {
+          "pageid": 43042840,
+          "ns": 0,
+          "title": "Claims to the first airplane flight",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-28T00:04:12Z",
+          "lastrevid": 1388118025,
+          "length": 43850
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12T23:20:09+00:00",
+  "n_queries": 20,
+  "metrics": {
+    "ndcg_cutoff": 10,
+    "gain": "label (linear)",
+    "precision_cutoff": 10,
+    "relevant_min_label": 2,
+    "unjudged": "label 0"
+  },
+  "qrels_sha256": "4c0159d4af3edd07462d5f247f0723534bd801340954e0e557a2d7c450ec9e43",
+  "runs_sha256": {
+    "bm25": "6fbfbfdd07c54bb36513eef115169e7df6f08723134d7422c0676541da59a4f3",
+    "ce": "0dd2c5b4c0c67f6c07ece1a7f4bd0529bf7fcb447d2213c995951d30e2aa1fb4",
+    "dense_minilm": "d9eab39d24fd57ad940bf57d4b0f8a0cc7d67bff3a095aa72c087766c950d660",
+    "dense_bge": "8f8214d50f71dfacc25bbe03cbeffe88e248990303a00b332b60aa71377f58cf",
+    "ce_narr": "58232eb9d0650d0d91e7c21272ed6f20df567386453e493fa80dd0e4d2429b7f"
+  },
+  "cross_checked_with": "ir_measures 0.4.3",
+  "means": {
+    "bm25": {
+      "nDCG@10": 0.7246393245445572,
+      "P@10": 0.575
+    },
+    "ce": {
+      "nDCG@10": 0.8428888493061315,
+      "P@10": 0.6950000000000001
+    },
+    "dense_minilm": {
+      "nDCG@10": 0.7527286106067956,
+      "P@10": 0.595
+    },
+    "dense_bge": {
+      "nDCG@10": 0.7604859963837218,
+      "P@10": 0.595
+    },
+    "ce_narr": {
+      "nDCG@10": 0.7612087884256723,
+      "P@10": 0.595
+    }
+  }
+}

@@ -1,0 +1,42 @@
+# Seed titles for Phase 1b, copied from the project brief (one per line).
+# Some are guesses: missing or redirected titles get reported, never substituted.
+Wright brothers
+Wilbur Wright
+Orville Wright
+Wright Flyer
+Wright Flyer III
+1902 Wright Glider
+Wright brothers patent war
+Charlie Taylor (mechanic)
+Huffman Prairie
+Kill Devil Hills
+Gustave Whitehead
+Alberto Santos-Dumont
+Santos-Dumont 14-bis
+Richard Pearse
+Clément Ader
+Ader Éole
+Ader Avion III
+Samuel Pierpont Langley
+Langley Aerodrome
+Charles M. Manly
+Manly–Balzer engine
+Claims to the first powered flight
+Otto Lilienthal
+Octave Chanute
+Augustus Moore Herring
+Hiram Maxim
+Karl Jatho
+Traian Vuia
+Jacob Ellehammer
+Glenn Curtiss
+Aerial Experiment Association
+Henri Farman
+Gabriel Voisin
+Louis Blériot
+Lyman Gilmore
+Preston Watson
+John J. Montgomery
+Percy Pilcher
+Félix du Temple
+Alexander Mozhaysky
