@@ -1,6 +1,7 @@
 # Retrieving Evidence for Contested Statements in Early Aviation History
 
-CS6200 Information Retrieval final project Rachit Nagula
+CS6200 Information Retrieval final project 
+Rachit Nagula
 
 Who flew first is disputed, and Wikipedia states many of these claims in single sentences. Given one such sentence (a "claim"), this system ranks paragraphs from *other* Wikipedia articles by how useful they are as evidence: passages that support the claim, qualify it, or contradict it. It does not decide whether the claim is true.
 
