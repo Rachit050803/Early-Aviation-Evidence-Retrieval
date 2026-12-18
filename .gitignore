@@ -1,0 +1,35 @@
+# --- Git-ignored (large or regenerable) ---
+# Dense embeddings (regenerable, large)
+data/emb/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Model / library caches, if they end up inside the project
+.cache/
+hf_cache/
+.hf_cache/
+huggingface/
+sentence_transformers_cache/
+torch_cache/
+
+# Secrets (API keys etc.)
+.env
+
+# OS / editor noise
+.DS_Store
+.Rhistory
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# --- Deliberately NOT ignored (kept in the repo) ---
+# data/articles.tsv, data/raw/, data/passages.jsonl, data/collection_stats.json
+# queries/, runs/, pool/, qrels/, results/

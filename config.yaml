@@ -176,7 +176,6 @@ judging:
   shuffle_seed: 42
 
 llm_judge:
-  model: null                           # Phase 8: API model id for `--api`; set it before running
   sample_fraction: 0.25                 # FIXED DESIGN: random 25% of the judged pool
   sample_seed: 42
   kappa_weights: linear                 # quadratic also reported

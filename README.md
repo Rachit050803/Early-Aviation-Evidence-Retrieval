@@ -2,6 +2,8 @@
 
 CS6200 Information Retrieval final project 
 
+Repository: [github.com/Rachit050803/Early-Aviation-Evidence-Retrieval](https://github.com/Rachit050803/Early-Aviation-Evidence-Retrieval)
+
 Who flew first is disputed, and Wikipedia states many of these claims in single sentences. Given one such sentence (a "claim"), this system ranks paragraphs from *other* Wikipedia articles by how useful they are as evidence: passages that support the claim, qualify it, or contradict it. It does not decide whether the claim is true.
 
 The problem studied is **on-topic but useless passages**. A passage that names the same aviator, aircraft or year can still say nothing that helps check the claim, and such passages crowd real evidence out of the top ranks.
@@ -69,6 +71,8 @@ A cross-encoder reranker over BM25 is the best system. Giving the reranker the q
 Python 3.13; everything runs on a laptop CPU.
 
 ```bash
+git clone https://github.com/Rachit050803/Early-Aviation-Evidence-Retrieval.git
+cd Early-Aviation-Evidence-Retrieval
 python -m venv .venv && source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pytest            # 28 tests
@@ -95,6 +99,6 @@ python -m src.agreement            # results/agreement.json
 python -m src.significance         # results/significance.json
 ```
 
-The dense runs cache their embeddings in `data/emb/`, which is git-ignored and rebuilt on the first run. To label the agreement sample through an API with `python -m src.llm_judge --api`, set `llm_judge.model` in `config.yaml` first.
+The dense runs cache their embeddings in `data/emb/`, which is git-ignored and rebuilt on the first run.
 
 **Article selection (optional).** The steps that produced the article list are kept for reference: `src.resolve_seeds`, `src.propose_candidates`, `src.propose_round2` and `src.candidate_report`. Their notes are in `data/articles_candidates.md`.
