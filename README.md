@@ -2,8 +2,6 @@
 
 CS6200 Information Retrieval final project 
 
-Rachit Nagula
-
 Who flew first is disputed, and Wikipedia states many of these claims in single sentences. Given one such sentence (a "claim"), this system ranks paragraphs from *other* Wikipedia articles by how useful they are as evidence: passages that support the claim, qualify it, or contradict it. It does not decide whether the claim is true.
 
 The problem studied is **on-topic but useless passages**. A passage that names the same aviator, aircraft or year can still say nothing that helps check the claim, and such passages crowd real evidence out of the top ranks.
